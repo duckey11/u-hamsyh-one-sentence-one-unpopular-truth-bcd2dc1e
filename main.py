@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "You're not too busy to reply, you're just too comfortable letting someone else wait for an answer you already decided not to give."
+SENTENCE = "You're not too busy to reply, you're just too comfortable making someone wait for an answer you already decided not to give."
 
 os.makedirs("/output", exist_ok=True)
 
